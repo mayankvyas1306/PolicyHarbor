@@ -1,0 +1,5 @@
+NovaCart Retail sample delivery policy
+
+Standard delivery typically takes three to five business days after dispatch. Orders placed on weekends and public holidays begin processing on the next business day.
+
+To track a dispatched order, open the Orders area of your account and choose Track shipment. The dispatch email also contains a tracking link.

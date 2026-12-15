@@ -1,0 +1,5 @@
+NovaCart Retail sample payments policy
+
+NovaCart accepts Visa, Mastercard, and PayPal at checkout. Available payment methods are shown before an order is placed.
+
+Card payments are authorized at checkout and normally captured when the order is dispatched. Your bank can confirm when an unused authorization will be removed.
